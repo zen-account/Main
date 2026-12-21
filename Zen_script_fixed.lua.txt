@@ -1,4 +1,4 @@
--- This file was protected using V4ltrixFuscator v0.3 [discord.gg/UNht7dQuH]
+-- This file was protected using smth
 
 return(function(_gb32,_gbuf,_gstr,_gtbl,_ggf,_gg,...)
 local _str=_gstr or string
